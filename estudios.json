@@ -1,0 +1,187 @@
+{
+ "envio": "",
+ "estudios": [
+  {
+   "id": "arquetipo-tesoro",
+   "estado": "pronto",
+   "desde": "",
+   "hasta": "",
+   "edadMin": 18,
+   "pideEdad": false,
+   "pidePais": false,
+   "t": {
+    "es": "¿Qué arquetipo te ha salido en El tesoro?",
+    "en": "Which archetype did you get in The treasure?",
+    "zh": "你在“宝藏”里得到了哪个原型?",
+    "hi": "«ख़ज़ाना» में आपको कौन-सा आर्किटाइप मिला?",
+    "ar": "ما النمط الذي ظهر لك في «الكنز»؟",
+    "fr": "Quel archétype as-tu obtenu dans Le trésor ?",
+    "bn": "«গুপ্তধন»-এ আপনার কোন আর্কিটাইপ এসেছে?",
+    "pt": "Que arquétipo saiu para você em O tesouro?",
+    "ru": "Какой архетип вам выпал в «Сокровище»?",
+    "id": "Arketipe apa yang kamu dapat di Harta Karun?",
+    "ur": "«خزانہ» میں آپ کا کون سا آرکی ٹائپ نکلا؟",
+    "de": "Welcher Archetyp ist bei dir in „Der Schatz“ herausgekommen?",
+    "ja": "「宝」でどのアーキタイプが出ましたか",
+    "it": "Quale archetipo ti è uscito in Il tesoro?",
+    "mr": "«खजिना» मध्ये तुम्हाला कोणता आर्किटाइप आला?"
+   },
+   "d": {
+    "es": "Al final del mapa, PsicoAprende te dice con qué personaje de la tripulación te pareces más por tu forma de usar la app. Queremos saber cuántas personas obtienen cada uno.",
+    "en": "At the end of the map, PsicoAprende tells you which crew character you are most like, based on how you use the app. We want to know how many people get each one.",
+    "zh": "在地图的终点,PsicoAprende 会根据你使用应用的方式,告诉你你和哪位船员角色最像。我们想知道每个角色各有多少人。",
+    "hi": "नक़्शे के आख़िर में PsicoAprende बताता है कि ऐप इस्तेमाल करने के आपके तरीक़े के आधार पर आप जहाज़ के दल के किस पात्र से सबसे ज़्यादा मिलते हैं। हम जानना चाहते हैं कि हर पात्र कितने लोगों को मिलता है।",
+    "ar": "في نهاية الخريطة يخبرك PsicoAprende بأي شخصية من طاقم السفينة يشبه أسلوبك في استخدام التطبيق أكثر. نريد أن نعرف كم شخصًا تظهر له كل شخصية.",
+    "fr": "Au bout de la carte, PsicoAprende te dit à quel personnage de l'équipage tu ressembles le plus, d'après ta façon d'utiliser l'appli. Nous voulons savoir combien de personnes obtiennent chacun.",
+    "bn": "মানচিত্রের শেষে PsicoAprende জানায়, অ্যাপ ব্যবহারের ধরন অনুযায়ী জাহাজের নাবিকদলের কোন চরিত্রের সঙ্গে আপনার সবচেয়ে বেশি মিল। আমরা জানতে চাই প্রতিটি চরিত্র কতজন পান।",
+    "pt": "No final do mapa, o PsicoAprende diz com qual personagem da tripulação você mais se parece pelo seu jeito de usar o app. Queremos saber quantas pessoas obtêm cada um.",
+    "ru": "В конце карты PsicoAprende говорит, на кого из команды корабля вы больше всего похожи по тому, как вы пользуетесь приложением. Мы хотим узнать, скольким людям выпадает каждый персонаж.",
+    "id": "Di ujung peta, PsicoAprende memberi tahu karakter awak kapal mana yang paling mirip denganmu berdasarkan caramu memakai aplikasi. Kami ingin tahu berapa orang yang mendapat masing-masing karakter.",
+    "ur": "نقشے کے آخر میں PsicoAprende بتاتا ہے کہ ایپ استعمال کرنے کے آپ کے انداز کی بنیاد پر آپ جہاز کے عملے کے کس کردار سے سب سے زیادہ ملتے ہیں۔ ہم جاننا چاہتے ہیں کہ ہر کردار کتنے لوگوں کا نکلتا ہے۔",
+    "de": "Am Ende der Karte sagt dir PsicoAprende, welcher Figur der Crew du aufgrund deiner Nutzung der App am meisten ähnelst. Wir möchten wissen, wie viele Personen welche Figur bekommen.",
+    "ja": "地図の最後で、PsicoAprendeは、アプリの使い方から、あなたが乗組員のどのキャラクターにいちばん似ているかを教えます。それぞれのキャラクターになる人が何人いるかを知りたいと考えています。",
+    "it": "Alla fine della mappa, PsicoAprende ti dice a quale personaggio dell'equipaggio somigli di più per il tuo modo di usare l'app. Vogliamo sapere quante persone ottengono ciascuno.",
+    "mr": "नकाशाच्या शेवटी, अ‍ॅप वापरण्याच्या तुमच्या पद्धतीवरून तुम्ही जहाजावरच्या चमूतल्या कोणत्या पात्रासारखे जास्त आहात ते PsicoAprende सांगते. प्रत्येक पात्र किती जणांना येते हे जाणून घ्यायचे आहे."
+   },
+   "q": {
+    "es": "Solo dos preguntas: qué personaje te ha salido y si crees que se parece a ti.",
+    "en": "Just two questions: which character you got and whether you think it is like you.",
+    "zh": "只有两个问题:你得到了哪个角色,以及你是否觉得它像你。",
+    "hi": "सिर्फ़ दो सवाल: आपको कौन-सा पात्र मिला और क्या आपको लगता है कि वह आपसे मेल खाता है।",
+    "ar": "سؤالان فقط: ما الشخصية التي ظهرت لك، وهل ترى أنها تشبهك.",
+    "fr": "Deux questions seulement : quel personnage tu as obtenu et si tu trouves qu'il te ressemble.",
+    "bn": "মাত্র দুটি প্রশ্ন: আপনার কোন চরিত্র এসেছে, আর আপনার কি মনে হয় সেটি আপনার মতো।",
+    "pt": "Só duas perguntas: que personagem saiu para você e se você acha que se parece com você.",
+    "ru": "Всего два вопроса: какой персонаж вам выпал и считаете ли вы, что он на вас похож.",
+    "id": "Hanya dua pertanyaan: karakter apa yang kamu dapat, dan apakah menurutmu mirip denganmu.",
+    "ur": "صرف دو سوال: آپ کا کون سا کردار نکلا اور کیا آپ کے خیال میں وہ آپ سے ملتا ہے۔",
+    "de": "Nur zwei Fragen: welche Figur bei dir herausgekommen ist und ob du findest, dass sie dir ähnelt.",
+    "ja": "質問は2つだけです。どのキャラクターが出たか、そして自分に似ていると思うかです。",
+    "it": "Solo due domande: quale personaggio ti è uscito e se pensi che ti somigli.",
+    "mr": "फक्त दोन प्रश्न: तुम्हाला कोणते पात्र आले आणि ते तुमच्यासारखे आहे असे तुम्हाला वाटते का."
+   },
+   "p": {
+    "es": "Por curiosidad y para mejorar El tesoro. No sirve para diagnosticar nada.",
+    "en": "Out of curiosity and to improve The treasure. It is not for diagnosing anything.",
+    "zh": "出于好奇,也为了改进“宝藏”。它不能用于任何诊断。",
+    "hi": "जिज्ञासा के लिए और «ख़ज़ाना» को बेहतर बनाने के लिए। इससे किसी तरह का निदान नहीं किया जाता।",
+    "ar": "بدافع الفضول ولتحسين «الكنز». لا تُستخدم لتشخيص أي شيء.",
+    "fr": "Par curiosité et pour améliorer Le trésor. Cela ne sert à diagnostiquer quoi que ce soit.",
+    "bn": "কৌতূহল থেকে এবং «গুপ্তধন» আরও ভালো করার জন্য। এটি কোনো রোগ নির্ণয়ের কাজে লাগে না।",
+    "pt": "Por curiosidade e para melhorar O tesouro. Não serve para diagnosticar nada.",
+    "ru": "Из любопытства и чтобы сделать «Сокровище» лучше. Это не служит для постановки диагноза.",
+    "id": "Karena ingin tahu dan untuk menyempurnakan Harta Karun. Ini bukan alat untuk mendiagnosis apa pun.",
+    "ur": "تجسس کے لیے اور «خزانہ» کو بہتر بنانے کے لیے۔ اس سے کوئی تشخیص نہیں کی جاتی۔",
+    "de": "Aus Neugier und um „Der Schatz“ zu verbessern. Sie dient nicht dazu, irgendetwas zu diagnostizieren.",
+    "ja": "興味から、そして「宝」をよりよくするためです。何かを診断するためのものではありません。",
+    "it": "Per curiosità e per migliorare Il tesoro. Non serve a diagnosticare nulla.",
+    "mr": "कुतूहल म्हणून आणि «खजिना» अधिक चांगला करण्यासाठी. याचा कोणत्याही निदानासाठी उपयोग होत नाही."
+   },
+   "preguntas": [
+    {
+     "id": "p1",
+     "t": {
+      "es": "¿Qué personaje te ha salido?",
+      "en": "Which character did you get?",
+      "zh": "你得到了哪个角色?",
+      "hi": "आपको कौन-सा पात्र मिला?",
+      "ar": "ما الشخصية التي ظهرت لك؟",
+      "fr": "Quel personnage as-tu obtenu ?",
+      "bn": "আপনার কোন চরিত্র এসেছে?",
+      "pt": "Que personagem saiu para você?",
+      "ru": "Какой персонаж вам выпал?",
+      "id": "Karakter apa yang kamu dapat?",
+      "ur": "آپ کا کون سا کردار نکلا؟",
+      "de": "Welche Figur ist bei dir herausgekommen?",
+      "ja": "どのキャラクターが出ましたか。",
+      "it": "Quale personaggio ti è uscito?",
+      "mr": "तुम्हाला कोणते पात्र आले?"
+     },
+     "auto": "tesoro"
+    },
+    {
+     "id": "p2",
+     "t": {
+      "es": "¿Crees que se parece a ti?",
+      "en": "Do you think it is like you?",
+      "zh": "你觉得它像你吗?",
+      "hi": "क्या आपको लगता है कि वह आपसे मेल खाता है?",
+      "ar": "هل ترى أنها تشبهك؟",
+      "fr": "Trouves-tu qu'il te ressemble ?",
+      "bn": "আপনার কি মনে হয় সেটি আপনার মতো?",
+      "pt": "Você acha que se parece com você?",
+      "ru": "Как вы считаете, он на вас похож?",
+      "id": "Menurutmu, apakah mirip denganmu?",
+      "ur": "کیا آپ کے خیال میں وہ آپ سے ملتا ہے؟",
+      "de": "Findest du, dass sie dir ähnelt?",
+      "ja": "自分に似ていると思いますか。",
+      "it": "Pensi che ti somigli?",
+      "mr": "ते तुमच्यासारखे आहे असे वाटते का?"
+     },
+     "o": [
+      {
+       "id": "mucho",
+       "t": {
+        "es": "Mucho",
+        "en": "A lot",
+        "zh": "很像",
+        "hi": "बहुत",
+        "ar": "كثيرًا",
+        "fr": "Beaucoup",
+        "bn": "অনেকটাই",
+        "pt": "Muito",
+        "ru": "Очень",
+        "id": "Sangat mirip",
+        "ur": "بہت",
+        "de": "Sehr",
+        "ja": "とても",
+        "it": "Molto",
+        "mr": "खूप"
+       }
+      },
+      {
+       "id": "poco",
+       "t": {
+        "es": "Un poco",
+        "en": "A little",
+        "zh": "有点像",
+        "hi": "थोड़ा",
+        "ar": "قليلًا",
+        "fr": "Un peu",
+        "bn": "কিছুটা",
+        "pt": "Um pouco",
+        "ru": "Немного",
+        "id": "Sedikit",
+        "ur": "تھوڑا",
+        "de": "Ein bisschen",
+        "ja": "少し",
+        "it": "Un po'",
+        "mr": "थोडे"
+       }
+      },
+      {
+       "id": "nada",
+       "t": {
+        "es": "Nada",
+        "en": "Not at all",
+        "zh": "一点也不像",
+        "hi": "बिल्कुल नहीं",
+        "ar": "أبدًا",
+        "fr": "Pas du tout",
+        "bn": "একেবারেই না",
+        "pt": "Nada",
+        "ru": "Совсем нет",
+        "id": "Tidak sama sekali",
+        "ur": "بالکل نہیں",
+        "de": "Gar nicht",
+        "ja": "まったく",
+        "it": "Per niente",
+        "mr": "अजिबात नाही"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
